@@ -1,0 +1,20 @@
+1. faça uma funçao que fale o apelido de alguem se o apelido tiver mais que 8 letras exiba: "muita letra seu betinha!"
+
+2. faça um algoritmo que recebe o numero de gols que o jogador fez, se o jogador fizer 2 gols exiba "parabens, voce foi o craque da partida", senao se o jogador fizer 1 gol exiba "boa partida meu jogador!",
+senao se o jogador nao fez nenhum gol exiba "sai daqui seu merda"
+
+3.faça uma funçao que exiba uma tabela de times (peça o nome dos times), peça quantas vitorias, derrotas e empates cada time teve, vitoria = 3 pontos; empate = 1 ponto; derrota = 0 pontos, calcule quem fica em primeiro e exiba para o lider "parabens voce venceu!"
+
+4. faça um algoritmo que recebe um numero, enquanto o numero for igual a 67 exiba "nossa, voce tem muita aura", se o numero digitado for diferente de 67 exiba "voce é um betinha moggadinho e sem aura"
+
+5. faça um medidor de aura, peça a aura do usuario, se a aura for igual ou maior que 67.000 exiba "nossa, que moggador de betinhas", senao exiba "vc é moggadinho por todos os alfas seu betinhas"
+
+6. faça uma calculadora de aura com arrow function, peça quantas vezes ele xingou, se ele xingou mais de 10 vezes exiba "perdeu muita aurinha ein", senao exiba "papo de farmar muita aurinha"
+
+7.faça uma funçao que recebe o nome do usuario e retorna com o vulgo dele. (dica: retorne com as 2 primeiras consoantes do nome dele, vinicius = VN, joao pedro = JP)
+
+8. faça uma funçao do penalti aleatorio, ela gera um numero entre 1 e 3, (1 = Gol, 2 = Trave, 3 = Para fora) exiba de acordo com o resultado, Conceitos: Math.random(), Math.floor() e estruturas switch/case.
+
+9. faça uma funçao do peido aleatorio, peça a nota do peido, se a nota for maior que 7 exiba "peido de qualidade!", senao exiba "peido fofo"
+
+10. faça uma funçao do site proibido, peça idade do usuario, se a idade for maior que 18 é verdadeiro, senao é falso
